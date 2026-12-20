@@ -1,0 +1,657 @@
+
+[2026-05-08 13:41:53.842102]
+Your bank account has been suspended. Verify immediately.
+
+Result: HAM
+Confidence: 75.42%
+
+[2026-05-08 13:44:18.605704]
+Meeting tomorrow at 10 AM in lab 3.
+
+Result: HAM
+Confidence: 97.55%
+
+[2026-05-08 13:44:53.629597]
+Let's complete the project today.
+
+Result: HAM
+Confidence: 94.52%
+
+[2026-05-08 13:44:58.830987]
+Amazon order delivered successfully.
+
+Result: HAM
+Confidence: 87.64%
+
+[2026-05-08 13:45:01.907005]
+Let's complete the project today.
+
+Result: HAM
+Confidence: 94.52%
+
+[2026-05-08 13:45:03.553548]
+Let's complete the project today.
+
+Result: HAM
+Confidence: 94.52%
+
+[2026-05-08 13:45:05.573493]
+Meeting tomorrow at 10 AM in lab 3.
+
+Result: HAM
+Confidence: 97.55%
+
+[2026-05-08 13:45:08.367544]
+Claim your lottery prize now!
+
+Result: SPAM
+Confidence: 90.88%
+
+[2026-05-08 13:45:14.321690]
+Amazon order delivered successfully.
+
+Result: HAM
+Confidence: 87.64%
+
+[2026-05-08 14:52:36.421882]
+Your bank account has been suspended. Verify immediately.
+
+Result: HAM
+Confidence: 75.42%
+
+[2026-05-08 14:53:28.179657]
+Claim your lottery prize now!
+
+Result: SPAM
+Confidence: 90.88%
+
+[2026-06-15 19:20:20.995783]
+jackpot!!!! 
+
+Result: HAM
+Confidence: 92.12%
+
+[2026-06-15 19:20:21.169393]
+jackpot!!!! 
+
+Result: HAM
+Confidence: 92.12%
+
+[2026-06-15 19:20:32.401843]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:34.456206]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:35.209393]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:35.807576]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:36.162296]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:36.295574]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:36.450717]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:36.591426]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:36.771626]
+reward!!!
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:42.303590]
+reward
+
+Result: HAM
+Confidence: 88.93%
+
+[2026-06-15 19:20:50.151085]
+bonus!!
+
+Result: HAM
+Confidence: 84.46%
+
+[2026-06-15 19:20:50.331724]
+bonus!!
+
+Result: HAM
+Confidence: 84.46%
+
+[2026-06-15 19:20:56.070949]
+Congratulations! You won $5000 cash prize. Click now!
+
+Result: SPAM
+Confidence: 66.36%
+
+[2026-06-15 19:21:21.253358]
+congratulations you won 10000$ tap the link to claim it 
+
+Result: HAM
+Confidence: 61.45%
+
+[2026-06-15 19:21:25.974897]
+congratulations you won 10000$ tap the link to claim it
+
+Result: HAM
+Confidence: 61.45%
+
+[2026-06-15 19:21:27.164440]
+congratulations you won 10000$ tap the link to claim it
+
+Result: HAM
+Confidence: 61.45%
+
+[2026-06-15 19:21:40.232583]
+Amazon order delivered successfully.
+
+Result: HAM
+Confidence: 87.64%
+
+[2026-06-15 19:21:45.095387]
+Claim your lottery prize now!
+
+Result: SPAM
+Confidence: 90.88%
+
+[2026-06-15 19:22:15.629629]
+congratulations you won 10000$ 
+
+Result: HAM
+Confidence: 74.94%
+
+[2026-06-15 19:32:29.238849]
+Amazon order delivered successfully.
+
+Result: HAM
+Confidence: 52.49%
+
+[2026-06-15 19:32:48.990502]
+congratulation! you won 1000$
+
+Result: SPAM
+Confidence: 84.36%
+
+[2026-06-15 19:33:04.106208]
+congratulation! you won 1000$ tap link to claim
+
+Result: SPAM
+Confidence: 88.86%
+
+[2026-06-15 19:33:05.705878]
+congratulation! you won 1000$ tap link to claim
+
+Result: SPAM
+Confidence: 88.86%
+
+[2026-06-15 19:33:05.854057]
+congratulation! you won 1000$ tap link to claim
+
+Result: SPAM
+Confidence: 88.86%
+
+[2026-06-15 19:33:06.033643]
+congratulation! you won 1000$ tap link to claim
+
+Result: SPAM
+Confidence: 88.86%
+
+[2026-06-15 19:33:06.915317]
+congratulation! you won 1000$ tap link to claim
+
+Result: SPAM
+Confidence: 88.86%
+
+[2026-06-15 19:33:07.095262]
+congratulation! you won 1000$ tap link to claim
+
+Result: SPAM
+Confidence: 88.86%
+
+[2026-06-15 19:33:19.168895]
+import pandas as pd
+import joblib
+import re
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.model_selection import train_test_split
+
+from sklearn.naive_bayes import MultinomialNB
+from sklearn.linear_model import LogisticRegression
+
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix
+)
+
+# ==========================================
+# TEXT CLEANING FUNCTION
+# ==========================================
+
+def clean_text(text):
+
+    text = str(text)
+
+    # Convert to lowercase
+    text = text.lower()
+
+    # Remove URLs
+    text = re.sub(r"http\S+", " ", text)
+
+    # Remove email addresses
+    text = re.sub(r"\S+@\S+", " ", text)
+
+    # Remove numbers
+    text = re.sub(r"\d+", " ", text)
+
+    # Remove punctuation
+    text = re.sub(r"[^a-zA-Z ]", " ", text)
+
+    # Remove extra spaces
+    text = re.sub(r"\s+", " ", text)
+
+    return text.strip()
+
+# ==========================================
+# LOAD DATASET
+# ==========================================
+
+print("Loading dataset...")
+
+try:
+    data = pd.read_csv(
+        "spam.csv",
+        encoding="latin-1"
+    )
+
+except Exception as e:
+
+    print("Error loading dataset:")
+    print(e)
+    exit()
+
+print("Dataset loaded successfully!")
+
+# ==========================================
+# DISPLAY DATASET INFO
+# ==========================================
+
+print("\nColumns Found:")
+print(data.columns)
+
+# ==========================================
+# HANDLE DATASET FORMAT
+# ==========================================
+
+if "v1" in data.columns and "v2" in data.columns:
+
+    data = data[["v1", "v2"]]
+
+    data.columns = [
+        "label",
+        "message"
+    ]
+
+elif "label" in data.columns and "message" in data.columns:
+
+    data = data[[
+        "label",
+        "message"
+    ]]
+
+else:
+
+    print("\nERROR:")
+    print("Required columns not found.")
+    print("Dataset must contain:")
+    print("v1 and v2")
+    print("OR")
+    print("label and message")
+
+    exit()
+
+# ==========================================
+# REMOVE NULL VALUES
+# ==========================================
+
+data.dropna(inplace=True)
+
+# ==========================================
+# CLEAN TEXT
+# ==========================================
+
+print("\nCleaning text...")
+
+data["message"] = data["message"].apply(
+    clean_text
+)
+
+# ==========================================
+# CONVERT LABELS
+# ==========================================
+
+data["label"] = data["label"].map({
+
+    "ham": 0,
+    "spam": 1
+
+})
+
+data.dropna(inplace=True)
+
+# ==========================================
+# FEATURES AND LABELS
+# ==========================================
+
+X = data["message"]
+
+y = data["label"]
+
+# ==========================================
+# TF-IDF VECTORIZATION
+# ==========================================
+
+print("\nVectorizing text...")
+
+vectorizer = TfidfVectorizer(
+
+    lowercase=True,
+
+    stop_words="english",
+
+    ngram_range=(1, 2),
+
+    min_df=2,
+
+    max_df=0.95
+
+)
+
+X = vectorizer.fit_transform(X)
+
+print(
+    "Vocabulary Size:",
+    len(vectorizer.vocabulary_)
+)
+
+# ==========================================
+# TRAIN TEST SPLIT
+# ==========================================
+
+X_train, X_test, y_train, y_test = train_test_split(
+
+    X,
+    y,
+
+    test_size=0.20,
+
+    random_state=42,
+
+    stratify=y
+
+)
+
+print(
+    "\nTraining Samples:",
+    X_train.shape[0]
+)
+
+print(
+    "Testing Samples:",
+    X_test.shape[0]
+)
+
+# ==========================================
+# NAIVE BAYES
+# ==========================================
+
+print("\nTraining Naive Bayes...")
+
+nb_model = MultinomialNB()
+
+nb_model.fit(
+    X_train,
+    y_train
+)
+
+nb_pred = nb_model.predict(
+    X_test
+)
+
+nb_accuracy = accuracy_score(
+    y_test,
+    nb_pred
+)
+
+print(
+    "\nNaive Bayes Accuracy:",
+    round(
+        nb_accuracy * 100,
+        2
+    ),
+    "%"
+)
+
+# ==========================================
+# LOGISTIC REGRESSION
+# ==========================================
+
+print(
+    "\nTraining Logistic Regression..."
+)
+
+lr_model = LogisticRegression(
+
+    max_iter=2000,
+
+    class_weight="balanced"
+
+)
+
+lr_model.fit(
+
+    X_train,
+    y_train
+
+)
+
+lr_pred = lr_model.predict(
+    X_test
+)
+
+lr_accuracy = accuracy_score(
+    y_test,
+    lr_pred
+)
+
+print(
+
+    "\nLogistic Regression Accuracy:",
+
+    round(
+        lr_accuracy * 100,
+        2
+    ),
+
+    "%"
+
+)
+
+# ==========================================
+# SELECT BEST MODEL
+# ==========================================
+
+if lr_accuracy > nb_accuracy:
+
+    best_model = lr_model
+
+    best_prediction = lr_pred
+
+    best_name = "Logistic Regression"
+
+else:
+
+    best_model = nb_model
+
+    best_prediction = nb_pred
+
+    best_name = "Naive Bayes"
+
+print(
+    "\nBest Model:",
+    best_name
+)
+
+# ==========================================
+# CLASSIFICATION REPORT
+# ==========================================
+
+print("\nClassification Report:\n")
+
+print(
+
+    classification_report(
+
+        y_test,
+
+        best_prediction,
+
+        target_names=[
+
+            "HAM",
+
+            "SPAM"
+
+        ]
+
+    )
+
+)
+
+# ==========================================
+# CONFUSION MATRIX
+# ==========================================
+
+print(
+    "\nConfusion Matrix:\n"
+)
+
+cm = confusion_matrix(
+
+    y_test,
+
+    best_prediction
+
+)
+
+print(cm)
+
+# ==========================================
+# SAVE MODEL
+# ==========================================
+
+joblib.dump(
+
+    best_model,
+
+    "spam_model.pkl"
+
+)
+
+joblib.dump(
+
+    vectorizer,
+
+    "vectorizer.pkl"
+
+)
+
+print(
+    "\nModel saved as spam_model.pkl"
+)
+
+print(
+    "Vectorizer saved as vectorizer.pkl"
+)
+
+print(
+    "\nTraining Completed Successfully!"
+)
+
+Result: SPAM
+Confidence: 51.81%
+
+[2026-06-15 19:34:53.522165]
+Hello Abhishek, your class starts at 10 AM tomorrow.
+
+Result: HAM
+Confidence: 80.45%
+
+[2026-06-15 19:35:05.754573]
+Meeting has been scheduled for Monday at 2 PM.
+
+Result: HAM
+Confidence: 77.12%
+
+[2026-06-15 19:35:41.775648]
+URGENT! Your account has been suspended. Verify immediately.
+
+Result: SPAM
+Confidence: 67.67%
+
+[2026-06-15 19:36:19.269445]
+Free iPhone waiting for you. Click to collect.
+
+Result: SPAM
+Confidence: 83.54%
+
+[2026-06-15 19:36:29.077288]
+Winner! Claim your reward before it expires.
+
+
+Result: SPAM
+Confidence: 80.95%
+
+[2026-06-16 10:06:14.496059]
+congratulations !! you won 1000$
+
+Result: SPAM
+Confidence: 71.57%
+
+[2026-12-18 16:30:39.393940]
+Meeting tomorrow at 10 AM in lab 3.
+Result: HAM
+Confidence: 96.44%
+---
